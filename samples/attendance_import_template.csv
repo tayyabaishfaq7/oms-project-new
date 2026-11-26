@@ -1,0 +1,4 @@
+organization,employee_email,shift,shift_start,shift_end,date,check_in,check_out,status
+Your Organization Name,employee@example.com,Morning Shift,09:00,17:00,2026-11-16,09:05,17:10,
+Your Organization Name,employee@example.com,,,,2026-11-17,09:40,17:00,
+Your Organization Name,other.employee@example.com,,,,2026-11-16,,,absent

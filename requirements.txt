@@ -1,0 +1,29 @@
+# Backend packages. (This file has no version pins, so the newest versions are installed.)
+# fastapi = web framework
+fastapi
+# uvicorn = the server that runs FastAPI
+uvicorn[standard]
+# SQLAlchemy = talks to the database (ORM)
+sqlalchemy>=2.0
+# PostgreSQL driver
+psycopg2-binary
+# request/response validation (incl. email checks)
+pydantic[email]
+# needed for form posts (login) and file uploads (CSV)
+python-multipart
+# login tokens (JWT)
+PyJWT
+# password hashing
+bcrypt
+# reads the .env file
+python-dotenv
+# timezone database (Asia/Karachi etc.), needed on Windows/slim Docker images
+tzdata
+# Claude API client (AI assistant)
+anthropic
+# HTTP client used by the Ollama and Gemini adapters
+httpx
+# CSV ingestion and dwell-time analytics
+pandas
+# openpyxl = reads Excel (.xlsx) files for the attendance/shift import
+openpyxl

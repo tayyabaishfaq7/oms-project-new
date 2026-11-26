@@ -1,0 +1,4 @@
+# Development/test packages: everything the app needs + the test runner.
+-r requirements.txt
+# pytest = runs the tests in tests/  (command: python -m pytest tests -q)
+pytest

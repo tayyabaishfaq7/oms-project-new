@@ -1,0 +1,14 @@
+.env
+.venv
+venv
+env
+__pycache__
+*.pyc
+.git
+.gitignore
+.vscode
+.pytest_cache
+*.md
+frontend/node_modules
+frontend/dist
+tests

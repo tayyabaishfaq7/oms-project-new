@@ -1,0 +1,17 @@
+# Never commit secrets or machine-specific files.
+.env
+.env.*
+!.env.example
+# Python virtual environments
+.venv/
+venv/
+env/
+# Python cache files
+__pycache__/
+*.py[cod]
+# pytest cache + test databases
+.pytest_cache/
+tests/*.db
+# npm packages and the frontend build output (recreated by `npm ci` / `npm run build`)
+frontend/node_modules/
+frontend/dist/

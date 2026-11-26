@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+psycopg2-binary
+pydantic[email]
+python-multipart
+PyJWT
+bcrypt
+python-dotenv
+tzdata
+anthropic
+httpx
